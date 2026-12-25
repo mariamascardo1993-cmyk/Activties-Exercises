@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Open one of the five web development activities.">
+    <title>My Activities</title>
+    <style>
+        :root {
+            color-scheme: light;
+            font-family: "Segoe UI", Arial, sans-serif;
+            color: #182235;
+            background: #f3f6fb;
+        }
+        * { box-sizing: border-box; }
+        body { min-height: 100vh; margin: 0; display: grid; place-items: center; padding: 32px 18px; }
+        main { width: min(900px, 100%); }
+        .intro { margin-bottom: 28px; }
+        .eyebrow { color: #5268cf; font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+        h1 { margin: 8px 0; font-size: clamp(2rem, 6vw, 3.25rem); }
+        .intro p:last-child { color: #667085; line-height: 1.6; }
+        .activities { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+        a.card { display: block; padding: 22px; border: 1px solid #e1e7f0; border-radius: 16px; background: white; color: inherit; text-decoration: none; box-shadow: 0 8px 24px #20345a0a; transition: transform .15s ease, box-shadow .15s ease; }
+        a.card:hover, a.card:focus-visible { transform: translateY(-3px); box-shadow: 0 14px 30px #20345a18; outline: 2px solid #5268cf; outline-offset: 2px; }
+        .number { display: grid; width: 38px; height: 38px; place-items: center; border-radius: 12px; background: #edf0ff; color: #4358c0; font-weight: 700; }
+        h2 { margin: 18px 0 6px; font-size: 1.15rem; }
+        .card p { margin: 0; color: #667085; font-size: .94rem; line-height: 1.5; }
+        .open { display: inline-block; margin-top: 18px; color: #4358c0; font-weight: 650; }
+    </style>
+</head>
+<body>
+    <main>
+        <header class="intro">
+            <p class="eyebrow">Web development exercises</p>
+            <h1>Choose an activity</h1>
+            <p>Open any activity below. Each one runs as its own web page.</p>
+        </header>
+        <section class="activities" aria-label="Activities">
+            <a class="card" href="Activity%201/1/index.html"><span class="number">01</span><h2>Activity 1</h2><p>Personal biography and hobbies.</p><span class="open">Open activity →</span></a>
+            <a class="card" href="Activity%202/2/index.html"><span class="number">02</span><h2>Activity 2</h2><p>Profile card.</p><span class="open">Open activity →</span></a>
+            <a class="card" href="Activity%203/3/index.html"><span class="number">03</span><h2>Activity 3</h2><p>Food menu cards.</p><span class="open">Open activity →</span></a>
+            <a class="card" href="Activity%204/index.html"><span class="number">04</span><h2>Activity 4</h2><p>Student registration form.</p><span class="open">Open activity →</span></a>
+            <a class="card" href="Activity%205/index.html"><span class="number">05</span><h2>Activity 5</h2><p>Campus club landing page.</p><span class="open">Open activity →</span></a>
+        </section>
+    </main>
+</body>
+</html>
