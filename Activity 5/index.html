@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Find your community and get involved with campus activities.">
+    <title>Campus Club | Find Your Community</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg site-nav" aria-label="Main navigation">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#home">Campus Club<span class="brand-dot">.</span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation"
+                        aria-controls="mainNavigation" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNavigation">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#activities">Activities</a></li>
+                        <li class="nav-item">
+                            <a class="btn btn-join nav-link px-4" href="#join">Join Us</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="home">
+        <section class="hero-section">
+            <div class="container hero-content">
+                <p class="eyebrow">YOUR CAMPUS, YOUR COMMUNITY</p>
+                <h1>Find your people.<br><span>Make campus yours.</span></h1>
+                <p class="hero-copy">Good friends, new experiences, and a place to belong are closer than you think.</p>
+                <a class="btn btn-join btn-lg" href="#join">Join Us <span aria-hidden="true">&rarr;</span></a>
+                <a class="hero-secondary-link" href="#activities">Explore activities</a>
+            </div>
+            <div class="hero-decoration" aria-hidden="true">CAMPUS LIFE&nbsp; / &nbsp;GOOD COMPANY&nbsp; / &nbsp;NEW ADVENTURES</div>
+        </section>
+
+        <section class="about-section section-space" id="about" aria-labelledby="about-title">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-5">
+                        <p class="eyebrow">A PLACE TO BELONG</p>
+                        <h2 id="about-title">Make more of your time here.</h2>
+                    </div>
+                    <div class="col-lg-7">
+                        <p class="about-copy">Campus Club brings students together through shared interests, new challenges, and plenty of good memories. Come as you are, meet your community, and find something you love doing.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="activities-section section-space" id="activities" aria-labelledby="activities-title">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">THERE'S SOMETHING FOR YOU</p>
+                        <h2 id="activities-title">Find your kind of fun.</h2>
+                    </div>
+                    <p class="section-intro">Try something new or bring a friend along.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <article class="activity-card h-100">
+                            <div class="activity-art art-creative" aria-hidden="true"><span>✳</span></div>
+                            <div class="activity-card-body">
+                                <p class="activity-category">MAKE & CREATE</p>
+                                <h3>Creative Corner</h3>
+                                <p>Unplug, get hands-on, and make something that is completely yours.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <article class="activity-card h-100">
+                            <div class="activity-art art-outdoors" aria-hidden="true"><span>↗</span></div>
+                            <div class="activity-card-body">
+                                <p class="activity-category">GET OUT THERE</p>
+                                <h3>Outside Together</h3>
+                                <p>Discover local trails, fresh air, and a new favorite study-break spot.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <article class="activity-card h-100">
+                            <div class="activity-art art-community" aria-hidden="true"><span>✦</span></div>
+                            <div class="activity-card-body">
+                                <p class="activity-category">MEET & CONNECT</p>
+                                <h3>Community Table</h3>
+                                <p>Share a meal, meet people from across campus, and feel at home.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="join-section section-space" id="join" aria-labelledby="join-title">
+            <div class="container">
+                <div class="join-panel row g-0">
+                    <div class="col-lg-5 join-message">
+                        <p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
+                        <h2 id="join-title">Come be part of it.</h2>
+                        <p>Leave us your details and take the first step toward finding your people.</p>
+                    </div>
+                    <div class="col-lg-7 join-form-wrap">
+                        <form action="#" method="get">
+                            <div class="mb-3">
+                                <label class="form-label" for="student-name">Name</label>
+                                <input class="form-control" id="student-name" name="name" type="text"
+                                       autocomplete="name" placeholder="Your name" required>
+                            </div>
+                            <div class="mb-4">
+                                <label class="form-label" for="student-email">Email address</label>
+                                <input class="form-control" id="student-email" name="email" type="email"
+                                       autocomplete="email" placeholder="you@example.com" required>
+                            </div>
+                            <button class="btn btn-join btn-lg w-100" type="submit">Count me in <span aria-hidden="true">&rarr;</span></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2">
+            <a class="footer-brand" href="#home">Campus Club<span class="brand-dot">.</span></a>
+            <p class="mb-0">&copy; 2026 Campus Club. Made for campus life.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
